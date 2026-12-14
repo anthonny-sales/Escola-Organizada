@@ -18,6 +18,7 @@ A proposta vai além de uma simples agenda ou lista de tarefas: transformar as r
 - [Funcionalidades](#funcionalidades)
 - [Público-alvo](#público-alvo)
 - [Tecnologias utilizadas](#tecnologias-utilizadas)
+- [Publicação no GitHub Pages](#publicação-no-github-pages)
 - [Diferenciais](#diferenciais)
 - [Equipe de desenvolvimento](#equipe-de-desenvolvimento)
 - [Status do projeto](#status-do-projeto)
@@ -165,6 +166,10 @@ O desenvolvimento da aplicação utiliza as seguintes tecnologias e ferramentas:
 | **React Router** | Gerenciamento da navegação entre páginas. |
 | **Lucide React** | Biblioteca de ícones. |
 | **LocalStorage** | Armazenamento de dados no navegador. |
+
+## Publicação no GitHub Pages
+
+Em **Settings > Pages**, defina **Build and deployment > Source** como **GitHub Actions**. O workflow `.github/workflows/deploy.yml` compila a aplicação e publica somente a pasta `dist`, incluindo o fallback necessário para as rotas do React Router. Não use publicação pela raiz do branch nem outro workflow Jekyll em paralelo.
 
 ## Diferenciais
 
