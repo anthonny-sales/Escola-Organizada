@@ -42,6 +42,14 @@ const router = createBrowserRouter([
     ] },
     { path: '*', element: <NotFoundPage /> },
   ] },
-])
+], {
+  basename: '/Escola-Organizada',
+})
 
-createRoot(document.getElementById('root')!).render(<StrictMode><AppStoreProvider><RouterProvider router={router} /></AppStoreProvider></StrictMode>)
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <AppStoreProvider>
+      <RouterProvider router={router} />
+    </AppStoreProvider>
+  </StrictMode>
+)
